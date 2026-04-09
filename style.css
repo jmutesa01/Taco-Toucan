@@ -17,6 +17,17 @@ nav a{
 p{
 
 }
+p,table{
+  margin-top: 13px;
+}
+table, td{
+border:1px solid gray;
+border-collapse: collapse;
+padding: 5px;
+}
+td{
+  width: 200px;
+}
 figure{
     margin: 21px 0;
     position: relative;
@@ -35,6 +46,11 @@ figcaption{
 img{
     max-width: 100%;
 }
+.width-90{
+  display: block;
+  margin: auto;
+  width:90%;
+}
 main{
     display: block;
     margin: auto;
@@ -44,7 +60,15 @@ section{
     
 }
 .image-on-left{
-
+height: 200px;
+width: 90%;
+margin: auto;
+display: block;
+}
+.clearf-fix{
+display: table;
+clear: both;
+content:"";
 }
 
 .image-on-left img{
@@ -53,14 +77,15 @@ section{
   height:150px;
   width:150px;
   object-fit:cover;
-  margin-right:10px;
-  margin-bottom:10px;
+  margin-right:30px;
+  margin-bottom:30px;
 }
 
 footer{
   background-color:#292938;
   color:white;
 }
+
 
 /* HERO Home page */
 .hero-homepage{
@@ -69,6 +94,7 @@ footer{
     background-image:url("images/green.jpg");
     background-position: center;
     background-size: cover;
+    margin-bottom:40px;
 }
 /* HERO contact page */
 
@@ -134,7 +160,7 @@ nav a{
   /* background: #292938; */
   /* NOTE Background color when hovering over links */
   color: #efefef;
-  Color of text when hovering over link
+  /* Color of text when hovering over link */
 }
 .mainNav .navBars {
   display: inline-block;
